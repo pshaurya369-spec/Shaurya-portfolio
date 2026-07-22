@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shaurya Pratap | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+header{
+    width:100%;
+    background:#1e293b;
+    position:fixed;
+    top:0;
+    z-index:1000;
+    box-shadow:0 5px 10px rgba(0,0,0,.3);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 10%;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    padding:20px;
+}
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero h2{
+    color:#38bdf8;
+    margin:15px 0;
+}
+
+.hero p{
+    max-width:700px;
+    line-height:1.7;
+}
+
+.btn{
+    margin-top:30px;
+    display:inline-block;
+    padding:14px 30px;
+    background:#38bdf8;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0284c7;
+}
+
+section{
+    padding:90px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+    color:#38bdf8;
+}
+
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    transition:.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+ul li{
+    margin-bottom:10px;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+.contact a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:#1e293b;
+}
+
+.badge{
+    display:inline-block;
+    padding:8px 18px;
+    background:#38bdf8;
+    border-radius:25px;
+    margin:5px;
+}
+
+</style>
+
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">Shaurya Pratap</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#academic">Academics</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+ 
+<img src="myphoto.jpg" alt="My Photo" style="width:50%; max-width:300px; display:block; margin:100px auto 20px auto;">
+
+<h1>Shaurya Pratap</h1>
+
+<h2>B.Tech CSE (Artificial Intelligence)</h2>
+
+<p>
+Student at Babu Banarasi Das University currently pursuing
+Bachelor of Technology in Computer Science Engineering (AI).
+Currently in 2nd Year (3rd Semester) with a passion for software
+development, web development, and AI technologies.
+</p>
+
+<a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="card">
+
+<p>
+
+Hello! I'm <b>Shaurya Pratap</b>, a B.Tech CSE-AI student at
+<b>Babu Banarasi Das University</b>. I enjoy learning programming,
+building websites, exploring Artificial Intelligence,
+and solving real-world problems through technology.
+
+</p>
+
+<br>
+
+<span class="badge">2nd Year</span>
+<span class="badge">3rd Semester</span>
+<span class="badge">CSE-AI</span>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="section-title">Skills</h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>Programming</h3>
+
+<ul>
+<li>C</li>
+<li>C++</li>
+<li>Python</li>
+<li>Java</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Web Development</h3>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+<li>Responsive Design</li>
+</ul>
+
+</div>
+
+<div class="card">
+
+<h3>Tools</h3>
+
+<ul>
+<li>Git</li>
+<li>GitHub</li>
+<li>VS Code</li>
+<li>MS Office</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="section-title">Projects</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>Portfolio Website</h3>
+
+<p>
+A responsive personal portfolio website showcasing my profile,
+skills, projects, and academic information.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Future Projects</h3>
+
+<p>
+More AI and Web Development projects will be added here.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="academic">
+
+<h2 class="section-title">Academic Information</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<h3>Current Year & Semester</h3>
+
+<p>
+
+Year : <b>2nd Year</b>
+
+</p>
+
+<p>
+
+Semester : <b>3rd Semester</b>
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>Fee Receipt</h3>
+
+<p>
+
+Upload or attach your latest fee receipt here.
+
+</p>
+
+<a href="receipts.html" class="btn">View Fee Receipts</a>
+
+</div>
+
+<div class="card">
+
+<h3>Result</h3>
+
+<p>
+
+Upload your latest semester result here.
+
+</p>
+
+<button class="btn" onclick="alert('Upload your Result PDF here.')">
+Upload
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact</h2>
+
+<div class="card contact">
+
+<p><strong>Name:</strong> Shaurya Pratap</p>
+
+<p><strong>Phone:</strong>
+<a href="tel:7974559606">7974559606</a>
+</p>
+
+<p><strong>Email:</strong>
+
+<a href="mailto:pshaurya369@bbdu.ac.in">
+pshaurya369@bbdu.ac.in
+</a>
+
+</p>
+
+<p>
+
+<a class="btn"
+target="_blank"
+href="https://www.linkedin.com/in/shaurya-pratap-376010392?utm_source=share_via&utm_content=profile&utm">
+
+LinkedIn Profile
+
+</a>
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p id="copyright"></p>
+
+</footer>
+
+<script>
+
+document.getElementById("copyright").innerHTML =
+"© " + new Date().getFullYear() +
+" Shaurya Pratap | All Rights Reserved.";
+
+</script>
+
+</body>
+</html>
