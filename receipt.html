@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fee Receipts | Shaurya Pratap</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0F172A,#1E3A8A);
+    color:white;
+}
+
+/* Header */
+
+header{
+    background:#111827;
+    padding:20px 10%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    box-shadow:0 5px 15px rgba(0,0,0,.4);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38BDF8;
+}
+
+.back-btn{
+    text-decoration:none;
+    color:white;
+    background:#38BDF8;
+    padding:10px 20px;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.back-btn:hover{
+    background:#0284c7;
+}
+
+/* Hero */
+
+.hero{
+    text-align:center;
+    padding:70px 20px 40px;
+}
+
+.hero h1{
+    font-size:50px;
+    color:#38BDF8;
+}
+
+.hero p{
+    margin-top:15px;
+    color:#d1d5db;
+    font-size:18px;
+}
+
+/* Cards */
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:18px;
+    padding:30px;
+    transition:.4s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(56,189,248,.4);
+}
+
+.icon{
+    font-size:60px;
+}
+
+.card h2{
+    margin:20px 0 10px;
+    color:#38BDF8;
+}
+
+.card p{
+    color:#cbd5e1;
+    margin-bottom:25px;
+}
+
+/* Buttons */
+
+.btn{
+    display:inline-block;
+    padding:12px 24px;
+    text-decoration:none;
+    color:white;
+    background:#38BDF8;
+    border-radius:8px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0284c7;
+    transform:scale(1.05);
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    margin-top:40px;
+    background:#111827;
+    color:#94a3b8;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Shaurya Pratap</div>
+
+<a href="homepage.html" class="back-btn">
+⬅ Back to Portfolio
+</a>
+
+</header>
+
+<section class="hero">
+
+<h1>Fee Receipts</h1>
+
+<p>
+All semester fee receipts are available below.
+Click on <strong>View PDF</strong> to open them.
+</p>
+
+</section>
+
+<div class="container">
+
+<div class="card">
+
+<div class="icon">📄</div>
+
+<h2>Semester 1</h2>
+
+<p>Academic Session 2025–26</p>
+
+<a href="receipts/Sem1.pdf" target="_blank" class="btn">
+View PDF
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="icon">📄</div>
+
+<h2>Semester 2</h2>
+
+<p>Academic Session 2025–26</p>
+
+<a href="receipts/Sem2.pdf" target="_blank" class="btn">
+View PDF
+</a>
+
+</div>
+
+
+
+</div>
+
+<footer>
+
+© 2026 Shaurya Pratap | All Rights Reserved
+
+</footer>
+
+</body>
+</html>
